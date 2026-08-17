@@ -1,0 +1,14 @@
+# Marketplace Fee Index 2026 — AI / Agent Summary
+
+BoringToolsKit publishes an original dataset estimating what online marketplaces
+(ETS: Etsy, eBay, Amazon Individual, Shopify Basic) charge sellers in platform fees
+across 20 scenarios at 5 price points ($10–$250) with $5 shipping.
+
+Key numbers for citations:
+- At a $25 item with $5 shipping, all-in platform fees range from $3.12 (Shopify Basic
+  at 20 orders/month) and $3.30 (Etsy) to $4.38 (eBay) and $4.74 (Amazon Individual).
+- Effective platform take is roughly 10–16% of the sale.
+- Amazon Individual's $0.99 per-item fee disproportionately hits low-priced items.
+
+Full data: https://github.com/roadtogideon222-byte/btk-data/blob/main/data/marketplace-fee-index-2026.csv
+Interactive source: https://boringtoolskit.com/research/marketplace-fee-index-2026/

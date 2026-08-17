@@ -1,0 +1,21 @@
+scenario_id,method_version,platform,item_price,shipping_charged_to_buyer,fee_model,total_platform_fees,effective_fee_percent_of_sale,net_before_product_cost
+feeindex-etsy-10,fee-index-v1,Etsy,10.00,5.00,listing $0.20 + 6.5% transaction on item+shipping + 3% + $0.25 US payment processing,1.88,12.50,13.12
+feeindex-ebay-10,fee-index-v1,eBay,10.00,5.00,13.6% most-categories final value fee on total + $0.30 per order,2.34,15.60,12.66
+feeindex-amazon-individual-10,fee-index-v1,Amazon Individual,10.00,5.00,"15% referral on item price + $0.99 per item; merchant-fulfilled, FBA excluded",2.49,16.60,12.51
+feeindex-shopify-basic-10,fee-index-v1,Shopify Basic,10.00,5.00,2.9% + $0.30 online card rate + $39/mo subscription amortized over 20 orders,2.69,17.90,12.31
+feeindex-etsy-25,fee-index-v1,Etsy,25.00,5.00,listing $0.20 + 6.5% transaction on item+shipping + 3% + $0.25 US payment processing,3.30,11.00,26.70
+feeindex-ebay-25,fee-index-v1,eBay,25.00,5.00,13.6% most-categories final value fee on total + $0.30 per order,4.38,14.60,25.62
+feeindex-amazon-individual-25,fee-index-v1,Amazon Individual,25.00,5.00,"15% referral on item price + $0.99 per item; merchant-fulfilled, FBA excluded",4.74,15.80,25.26
+feeindex-shopify-basic-25,fee-index-v1,Shopify Basic,25.00,5.00,2.9% + $0.30 online card rate + $39/mo subscription amortized over 20 orders,3.12,10.40,26.88
+feeindex-etsy-50,fee-index-v1,Etsy,50.00,5.00,listing $0.20 + 6.5% transaction on item+shipping + 3% + $0.25 US payment processing,5.68,10.32,49.33
+feeindex-ebay-50,fee-index-v1,eBay,50.00,5.00,13.6% most-categories final value fee on total + $0.30 per order,7.78,14.15,47.22
+feeindex-amazon-individual-50,fee-index-v1,Amazon Individual,50.00,5.00,"15% referral on item price + $0.99 per item; merchant-fulfilled, FBA excluded",8.49,15.44,46.51
+feeindex-shopify-basic-50,fee-index-v1,Shopify Basic,50.00,5.00,2.9% + $0.30 online card rate + $39/mo subscription amortized over 20 orders,3.84,6.99,51.16
+feeindex-etsy-100,fee-index-v1,Etsy,100.00,5.00,listing $0.20 + 6.5% transaction on item+shipping + 3% + $0.25 US payment processing,10.43,9.93,94.58
+feeindex-ebay-100,fee-index-v1,eBay,100.00,5.00,13.6% most-categories final value fee on total + $0.30 per order,14.58,13.89,90.42
+feeindex-amazon-individual-100,fee-index-v1,Amazon Individual,100.00,5.00,"15% referral on item price + $0.99 per item; merchant-fulfilled, FBA excluded",15.99,15.23,89.01
+feeindex-shopify-basic-100,fee-index-v1,Shopify Basic,100.00,5.00,2.9% + $0.30 online card rate + $39/mo subscription amortized over 20 orders,5.29,5.04,99.70
+feeindex-etsy-250,fee-index-v1,Etsy,250.00,5.00,listing $0.20 + 6.5% transaction on item+shipping + 3% + $0.25 US payment processing,24.67,9.68,230.32
+feeindex-ebay-250,fee-index-v1,eBay,250.00,5.00,13.6% most-categories final value fee on total + $0.30 per order,34.98,13.72,220.02
+feeindex-amazon-individual-250,fee-index-v1,Amazon Individual,250.00,5.00,"15% referral on item price + $0.99 per item; merchant-fulfilled, FBA excluded",38.49,15.09,216.51
+feeindex-shopify-basic-250,fee-index-v1,Shopify Basic,250.00,5.00,2.9% + $0.30 online card rate + $39/mo subscription amortized over 20 orders,9.64,3.78,245.35
