@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roadtogideon222-byte.github.io/btk-data/sitemap.xml
