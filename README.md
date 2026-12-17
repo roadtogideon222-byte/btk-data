@@ -49,6 +49,22 @@ Verify against the official fee schedule before a pricing decision.
 Interactive version and the live calculators behind this data live on
 BoringToolsKit: https://boringtoolskit.com/research/marketplace-fee-index-2026/
 
+## US Federal Tax Brackets & Contribution Caps (2026 vs. 2027)
+
+Verified 2026 vs. 2027 IRS inflation adjustments (`IRS Rev. Proc. 2026-35`), SSA FICA wage base (`$192,300`), 401(k)/HSA caps, and OBBBA SALT cap indexing (`$40,400 -> $40,804`) — powering the live 2026/2027 hybrid selectors on [BoringToolsKit](https://boringtoolskit.com/paycheck-calc/).
+
+| Metric | 2026 | 2027 | Delta | Calculator |
+|---|---:|---:|---:|---|
+| Standard Deduction (Single) | $16,100 | $16,600 | +$500 | [Paycheck Calculator](https://boringtoolskit.com/paycheck-calc/) |
+| Standard Deduction (MFJ) | $32,200 | $33,200 | +$1,000 | [Paycheck Calculator](https://boringtoolskit.com/paycheck-calc/) |
+| Social Security FICA Wage Base | $184,500 | $192,300 | +$7,800 | [Self-Employment Tax](https://boringtoolskit.com/self-employment-tax/) |
+| 401(k) Elective Deferral (Under 50 / 50+) | $24,500 / $32,500 | $25,500 / $34,000 | +$1,000 / +$1,500 | [401(k) Match Calculator](https://boringtoolskit.com/401k-employer-match-calculator/) |
+| HSA Limit (Self / Family) | $4,400 / $8,750 | $4,500 / $9,000 | +$100 / +$250 | [Paycheck Calculator](https://boringtoolskit.com/paycheck-calc/) |
+| OBBBA SALT Deduction Cap (Single / MFJ) | $40,400 | $40,804 | +$404 | [SALT Deduction](https://saltdeductioncalculator.com/) / [Rent vs. Buy](https://boringtoolskit.com/rent-vs-buy-calculator/) |
+
+- `data/irs-2026-2027-tax-brackets-and-caps.json` — full federal bracket tables + caps (JSON)
+- `data/irs-2026-2027-tax-caps-summary.csv` — flat summary table (CSV)
+
 ## License
 
 MIT © BoringToolsKit

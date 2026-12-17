@@ -1,0 +1,477 @@
+{
+  "dataset": "US Federal Tax Brackets, FICA, 401(k), HSA & OBBBA SALT Caps (2026 vs. 2027)",
+  "verified_date": "2026-12-17",
+  "sources": [
+    "IRS Rev. Proc. 2026-35 (2027 inflation adjustments)",
+    "SSA 2027 Contribution and Benefit Base ($192,300)",
+    "OBBBA (P.L. 119-21) SALT cap indexing"
+  ],
+  "interactive_calculators": {
+    "paycheck": "https://boringtoolskit.com/paycheck-calc/",
+    "self_employment_tax": "https://boringtoolskit.com/self-employment-tax/",
+    "401k_match": "https://boringtoolskit.com/401k-employer-match-calculator/",
+    "rent_vs_buy": "https://boringtoolskit.com/rent-vs-buy-calculator/",
+    "salt_deduction": "https://saltdeductioncalculator.com/"
+  },
+  "federalByYear": {
+    "2026": {
+      "standardDeduction": {
+        "single": 16100,
+        "married": 32200,
+        "head": 24150,
+        "mfs": 16100
+      },
+      "fica": {
+        "socialSecurityRate": 0.062,
+        "socialSecurityWageBase": 184500,
+        "medicareRate": 0.0145,
+        "additionalMedicareRate": 0.009,
+        "additionalMedicareThresholds": {
+          "single": 200000,
+          "married": 250000,
+          "head": 200000,
+          "mfs": 125000
+        }
+      },
+      "brackets": {
+        "single": [
+          {
+            "min": 0,
+            "max": 12400,
+            "rate": 0.1
+          },
+          {
+            "min": 12400,
+            "max": 50400,
+            "rate": 0.12
+          },
+          {
+            "min": 50400,
+            "max": 105700,
+            "rate": 0.22
+          },
+          {
+            "min": 105700,
+            "max": 201775,
+            "rate": 0.24
+          },
+          {
+            "min": 201775,
+            "max": 256225,
+            "rate": 0.32
+          },
+          {
+            "min": 256225,
+            "max": 640600,
+            "rate": 0.35
+          },
+          {
+            "min": 640600,
+            "max": null,
+            "rate": 0.37
+          }
+        ],
+        "married": [
+          {
+            "min": 0,
+            "max": 24800,
+            "rate": 0.1
+          },
+          {
+            "min": 24800,
+            "max": 100800,
+            "rate": 0.12
+          },
+          {
+            "min": 100800,
+            "max": 211400,
+            "rate": 0.22
+          },
+          {
+            "min": 211400,
+            "max": 403550,
+            "rate": 0.24
+          },
+          {
+            "min": 403550,
+            "max": 512450,
+            "rate": 0.32
+          },
+          {
+            "min": 512450,
+            "max": 768700,
+            "rate": 0.35
+          },
+          {
+            "min": 768700,
+            "max": null,
+            "rate": 0.37
+          }
+        ],
+        "head": [
+          {
+            "min": 0,
+            "max": 17700,
+            "rate": 0.1
+          },
+          {
+            "min": 17700,
+            "max": 67450,
+            "rate": 0.12
+          },
+          {
+            "min": 67450,
+            "max": 105700,
+            "rate": 0.22
+          },
+          {
+            "min": 105700,
+            "max": 201750,
+            "rate": 0.24
+          },
+          {
+            "min": 201750,
+            "max": 256200,
+            "rate": 0.32
+          },
+          {
+            "min": 256200,
+            "max": 640600,
+            "rate": 0.35
+          },
+          {
+            "min": 640600,
+            "max": null,
+            "rate": 0.37
+          }
+        ],
+        "mfs": [
+          {
+            "min": 0,
+            "max": 12400,
+            "rate": 0.1
+          },
+          {
+            "min": 12400,
+            "max": 50400,
+            "rate": 0.12
+          },
+          {
+            "min": 50400,
+            "max": 105700,
+            "rate": 0.22
+          },
+          {
+            "min": 105700,
+            "max": 201775,
+            "rate": 0.24
+          },
+          {
+            "min": 201775,
+            "max": 256225,
+            "rate": 0.32
+          },
+          {
+            "min": 256225,
+            "max": 384350,
+            "rate": 0.35
+          },
+          {
+            "min": 384350,
+            "max": null,
+            "rate": 0.37
+          }
+        ]
+      }
+    },
+    "2027": {
+      "standardDeduction": {
+        "single": 16600,
+        "married": 33200,
+        "head": 24925,
+        "mfs": 16600
+      },
+      "fica": {
+        "socialSecurityRate": 0.062,
+        "socialSecurityWageBase": 192300,
+        "medicareRate": 0.0145,
+        "additionalMedicareRate": 0.009,
+        "additionalMedicareThresholds": {
+          "single": 200000,
+          "married": 250000,
+          "head": 200000,
+          "mfs": 125000
+        }
+      },
+      "brackets": {
+        "single": [
+          {
+            "min": 0,
+            "max": 12800,
+            "rate": 0.1
+          },
+          {
+            "min": 12800,
+            "max": 52025,
+            "rate": 0.12
+          },
+          {
+            "min": 52025,
+            "max": 109125,
+            "rate": 0.22
+          },
+          {
+            "min": 109125,
+            "max": 208325,
+            "rate": 0.24
+          },
+          {
+            "min": 208325,
+            "max": 264550,
+            "rate": 0.32
+          },
+          {
+            "min": 264550,
+            "max": 661375,
+            "rate": 0.35
+          },
+          {
+            "min": 661375,
+            "max": null,
+            "rate": 0.37
+          }
+        ],
+        "married": [
+          {
+            "min": 0,
+            "max": 25600,
+            "rate": 0.1
+          },
+          {
+            "min": 25600,
+            "max": 104050,
+            "rate": 0.12
+          },
+          {
+            "min": 104050,
+            "max": 218250,
+            "rate": 0.22
+          },
+          {
+            "min": 218250,
+            "max": 416650,
+            "rate": 0.24
+          },
+          {
+            "min": 416650,
+            "max": 529100,
+            "rate": 0.32
+          },
+          {
+            "min": 529100,
+            "max": 793650,
+            "rate": 0.35
+          },
+          {
+            "min": 793650,
+            "max": null,
+            "rate": 0.37
+          }
+        ],
+        "head": [
+          {
+            "min": 0,
+            "max": 18250,
+            "rate": 0.1
+          },
+          {
+            "min": 18250,
+            "max": 69650,
+            "rate": 0.12
+          },
+          {
+            "min": 69650,
+            "max": 109100,
+            "rate": 0.22
+          },
+          {
+            "min": 109100,
+            "max": 208300,
+            "rate": 0.24
+          },
+          {
+            "min": 208300,
+            "max": 264550,
+            "rate": 0.32
+          },
+          {
+            "min": 264550,
+            "max": 661350,
+            "rate": 0.35
+          },
+          {
+            "min": 661350,
+            "max": null,
+            "rate": 0.37
+          }
+        ],
+        "mfs": [
+          {
+            "min": 0,
+            "max": 12800,
+            "rate": 0.1
+          },
+          {
+            "min": 12800,
+            "max": 52025,
+            "rate": 0.12
+          },
+          {
+            "min": 52025,
+            "max": 109125,
+            "rate": 0.22
+          },
+          {
+            "min": 109125,
+            "max": 208325,
+            "rate": 0.24
+          },
+          {
+            "min": 208325,
+            "max": 264550,
+            "rate": 0.32
+          },
+          {
+            "min": 264550,
+            "max": 396825,
+            "rate": 0.35
+          },
+          {
+            "min": 396825,
+            "max": null,
+            "rate": 0.37
+          }
+        ]
+      }
+    }
+  },
+  "caps": [
+    {
+      "metric": "Standard Deduction (Single / MFS)",
+      "unit": "USD",
+      "tax_year_2026": 16100,
+      "tax_year_2027": 16600,
+      "delta": 500,
+      "primary_source": "IRS Rev. Proc. 2026-35",
+      "calculator_url": "https://boringtoolskit.com/paycheck-calc/"
+    },
+    {
+      "metric": "Standard Deduction (Married Filing Jointly)",
+      "unit": "USD",
+      "tax_year_2026": 32200,
+      "tax_year_2027": 33200,
+      "delta": 1000,
+      "primary_source": "IRS Rev. Proc. 2026-35",
+      "calculator_url": "https://boringtoolskit.com/paycheck-calc/"
+    },
+    {
+      "metric": "Standard Deduction (Head of Household)",
+      "unit": "USD",
+      "tax_year_2026": 24150,
+      "tax_year_2027": 24925,
+      "delta": 775,
+      "primary_source": "IRS Rev. Proc. 2026-35",
+      "calculator_url": "https://boringtoolskit.com/paycheck-calc/"
+    },
+    {
+      "metric": "Social Security FICA Wage Base",
+      "unit": "USD",
+      "tax_year_2026": 184500,
+      "tax_year_2027": 192300,
+      "delta": 7800,
+      "primary_source": "SSA 2027 Wage Base Notice",
+      "calculator_url": "https://boringtoolskit.com/self-employment-tax/"
+    },
+    {
+      "metric": "401(k) / 403(b) / 457 Employee Elective Deferral (Under 50)",
+      "unit": "USD",
+      "tax_year_2026": 24500,
+      "tax_year_2027": 25500,
+      "delta": 1000,
+      "primary_source": "IRS Notice 2026-68 / Rev. Proc. 2026-35",
+      "calculator_url": "https://boringtoolskit.com/401k-employer-match-calculator/"
+    },
+    {
+      "metric": "401(k) / 403(b) / 457 Total Deferral Limit (Age 50+)",
+      "unit": "USD",
+      "tax_year_2026": 32500,
+      "tax_year_2027": 34000,
+      "delta": 1500,
+      "primary_source": "IRS Notice 2026-68 / Rev. Proc. 2026-35",
+      "calculator_url": "https://boringtoolskit.com/401k-employer-match-calculator/"
+    },
+    {
+      "metric": "Traditional / Roth IRA Annual Limit (Under 50)",
+      "unit": "USD",
+      "tax_year_2026": 7500,
+      "tax_year_2027": 7500,
+      "delta": 0,
+      "primary_source": "IRS Rev. Proc. 2026-35",
+      "calculator_url": "https://boringtoolskit.com/401k-employer-match-calculator/"
+    },
+    {
+      "metric": "Traditional / Roth IRA Annual Limit (Age 50+)",
+      "unit": "USD",
+      "tax_year_2026": 8600,
+      "tax_year_2027": 8600,
+      "delta": 0,
+      "primary_source": "IRS Rev. Proc. 2026-35",
+      "calculator_url": "https://boringtoolskit.com/401k-employer-match-calculator/"
+    },
+    {
+      "metric": "HSA Annual Limit (Self-Only HDHP)",
+      "unit": "USD",
+      "tax_year_2026": 4400,
+      "tax_year_2027": 4500,
+      "delta": 100,
+      "primary_source": "IRS Rev. Proc. 2026-22",
+      "calculator_url": "https://boringtoolskit.com/paycheck-calc/"
+    },
+    {
+      "metric": "HSA Annual Limit (Family HDHP)",
+      "unit": "USD",
+      "tax_year_2026": 8750,
+      "tax_year_2027": 9000,
+      "delta": 250,
+      "primary_source": "IRS Rev. Proc. 2026-22",
+      "calculator_url": "https://boringtoolskit.com/paycheck-calc/"
+    },
+    {
+      "metric": "OBBBA SALT Deduction Cap (Single / MFJ / HoH)",
+      "unit": "USD",
+      "tax_year_2026": 40400,
+      "tax_year_2027": 40804,
+      "delta": 404,
+      "primary_source": "OBBBA (P.L. 119-21) + 1% Annual Indexing",
+      "calculator_url": "https://saltdeductioncalculator.com/"
+    },
+    {
+      "metric": "OBBBA SALT Deduction Cap (Married Filing Separately)",
+      "unit": "USD",
+      "tax_year_2026": 20200,
+      "tax_year_2027": 20402,
+      "delta": 202,
+      "primary_source": "OBBBA (P.L. 119-21) + 1% Annual Indexing",
+      "calculator_url": "https://saltdeductioncalculator.com/"
+    },
+    {
+      "metric": "OBBBA SALT Phase-Down MAGI Threshold (Single / MFJ)",
+      "unit": "USD",
+      "tax_year_2026": 505000,
+      "tax_year_2027": 510050,
+      "delta": 5050,
+      "primary_source": "OBBBA (P.L. 119-21) + 1% Annual Indexing",
+      "calculator_url": "https://boringtoolskit.com/rent-vs-buy-calculator/"
+    }
+  ]
+}

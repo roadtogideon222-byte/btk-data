@@ -1,0 +1,14 @@
+metric,unit,tax_year_2026,tax_year_2027,delta,primary_source,calculator_url
+Standard Deduction (Single / MFS),USD,16100,16600,500,IRS Rev. Proc. 2026-35,https://boringtoolskit.com/paycheck-calc/
+Standard Deduction (Married Filing Jointly),USD,32200,33200,1000,IRS Rev. Proc. 2026-35,https://boringtoolskit.com/paycheck-calc/
+Standard Deduction (Head of Household),USD,24150,24925,775,IRS Rev. Proc. 2026-35,https://boringtoolskit.com/paycheck-calc/
+Social Security FICA Wage Base,USD,184500,192300,7800,SSA 2027 Wage Base Notice,https://boringtoolskit.com/self-employment-tax/
+401(k) / 403(b) / 457 Employee Elective Deferral (Under 50),USD,24500,25500,1000,IRS Notice 2026-68 / Rev. Proc. 2026-35,https://boringtoolskit.com/401k-employer-match-calculator/
+401(k) / 403(b) / 457 Total Deferral Limit (Age 50+),USD,32500,34000,1500,IRS Notice 2026-68 / Rev. Proc. 2026-35,https://boringtoolskit.com/401k-employer-match-calculator/
+Traditional / Roth IRA Annual Limit (Under 50),USD,7500,7500,0,IRS Rev. Proc. 2026-35,https://boringtoolskit.com/401k-employer-match-calculator/
+Traditional / Roth IRA Annual Limit (Age 50+),USD,8600,8600,0,IRS Rev. Proc. 2026-35,https://boringtoolskit.com/401k-employer-match-calculator/
+HSA Annual Limit (Self-Only HDHP),USD,4400,4500,100,IRS Rev. Proc. 2026-22,https://boringtoolskit.com/paycheck-calc/
+HSA Annual Limit (Family HDHP),USD,8750,9000,250,IRS Rev. Proc. 2026-22,https://boringtoolskit.com/paycheck-calc/
+OBBBA SALT Deduction Cap (Single / MFJ / HoH),USD,40400,40804,404,OBBBA (P.L. 119-21) + 1% Annual Indexing,https://saltdeductioncalculator.com/
+OBBBA SALT Deduction Cap (Married Filing Separately),USD,20200,20402,202,OBBBA (P.L. 119-21) + 1% Annual Indexing,https://saltdeductioncalculator.com/
+OBBBA SALT Phase-Down MAGI Threshold (Single / MFJ),USD,505000,510050,5050,OBBBA (P.L. 119-21) + 1% Annual Indexing,https://boringtoolskit.com/rent-vs-buy-calculator/
