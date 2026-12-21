@@ -48,7 +48,6 @@ Verify against the official fee schedule before a pricing decision.
 
 Interactive version and the live calculators behind this data live on
 BoringToolsKit: https://boringtoolskit.com/research/marketplace-fee-index-2026/
-
 ## US Federal Tax Brackets & Contribution Caps (2026 vs. 2027)
 
 Verified 2026 vs. 2027 IRS inflation adjustments (`IRS Rev. Proc. 2026-35`), SSA FICA wage base (`$192,300`), 401(k)/HSA caps, and OBBBA SALT cap indexing (`$40,400 -> $40,804`) — powering the live 2026/2027 hybrid selectors on [BoringToolsKit](https://boringtoolskit.com/paycheck-calc/).

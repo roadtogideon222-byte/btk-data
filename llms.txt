@@ -12,7 +12,6 @@ Key numbers for citations:
 
 Full data: https://github.com/roadtogideon222-byte/btk-data/blob/main/data/marketplace-fee-index-2026.csv
 Interactive source: https://boringtoolskit.com/research/marketplace-fee-index-2026/
-
 # US Federal Tax Brackets & Caps (2026 vs. 2027)
 Verified IRS Rev. Proc. 2026-35 & SSA 2027 tables:
 - 2027 Standard Deduction: $16,600 Single, $33,200 MFJ, $24,925 HoH (2026: $16,100 / $32,200 / $24,150).
